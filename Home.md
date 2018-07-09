@@ -14,7 +14,7 @@ Administrative Functionality
 
 You can load a mesh by clicking the "Load Mesh" button. This will let you load either a PLY or OBJ file. During this loading procedure, the chosen loading options apply:
 
-![Loading Options](img/LoadingOptions.JPG]
+![Loading Options](img/LoadingOptions.JPG)
 
 **Triangle Merging**: The first two settings allow you to load triangle meshes that were originally quad meshes. If "Merge Triangulated Quads" is checked, the application will try to pair neighboring triangles to form quads. This will use a very simple greedy approach, so do not expect wonders from this function. The "Angle Threshold" determines how tolerant triangle pairing is. A pair is considered valid if the corners of the resulting quad are right angles (with a maximum deviation of the chosen angle threshold).
 
@@ -32,7 +32,7 @@ You can load a mesh by clicking the "Load Mesh" button. This will let you load e
 
 **Display Options**: The following options are available:
 
-![Display Options](img/DisplayOptions.JPG]
+![Display Options](img/DisplayOptions.JPG)
 
 - **Show Faces**: Shows the facets of the loaded mesh.
 - **Show Wireframe**: Shows a wireframe overlay over the mesh. Only the original edges are shown. The Catmull-Clark subdivision is not shown.
